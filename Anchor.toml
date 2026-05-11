@@ -6,7 +6,7 @@ resolution = true
 skip-lint = false
 
 [programs.localnet]
-anchor_escrow_q2_2026 = "DfYWchGLtTmd1aVvQkL2Rpvz7SnvKN8dBhzDFhaj3MBm"
+anchor_escrow_q2_2026 = "2wAGpHwnobPkNadHKVgzuXrAFHvc2jKWBbTnxmphyzar"
 
 [provider]
 cluster = "localnet"
