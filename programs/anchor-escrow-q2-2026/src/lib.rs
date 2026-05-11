@@ -7,7 +7,7 @@ pub use constants::*;
 pub use instructions::*;
 pub use state::*;
 
-declare_id!("DfYWchGLtTmd1aVvQkL2Rpvz7SnvKN8dBhzDFhaj3MBm");
+declare_id!("2wAGpHwnobPkNadHKVgzuXrAFHvc2jKWBbTnxmphyzar");
 
 #[program]
 pub mod anchor_escrow_q2_2026 {
